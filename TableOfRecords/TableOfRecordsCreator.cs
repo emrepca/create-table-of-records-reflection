@@ -42,12 +42,8 @@ namespace TableOfRecords
                 foreach (var item in collection)
                 {
                     var value = properties[i].GetValue(item);
-                    if (value != null)
-                    {
-                        var length = value.ToString().Length;
-                        var valueLength = length;
-                        maxWidth = Math.Max(maxWidth, valueLength);
-                    }
+                    var valueLength = value?.ToString()?.Length ?? 0;
+                    maxWidth = Math.Max(maxWidth, valueLength);
                 }
 
                 columnWidths[i] = maxWidth;

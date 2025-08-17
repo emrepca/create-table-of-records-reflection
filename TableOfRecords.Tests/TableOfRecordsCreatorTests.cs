@@ -100,5 +100,5 @@ public class TableOfRecordsCreatorTests
     [Test]
     public void WriteTable_If_TextWriter_Is_Null_Throw_ArgumentNullException()
         => Assert.Throws<ArgumentNullException>(() =>
-            TableOfRecordsCreator.WriteTable(TestCasesDataSource.ProfileBasic, null));
+            TableOfRecordsCreator.WriteTable(TestCasesDataSource.ProfileBasic, null!));
 }
